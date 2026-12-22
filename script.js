@@ -625,7 +625,7 @@ $("openCheckoutBtn").addEventListener("click", openCheckout);
 $("checkoutForm").addEventListener("submit", (e) => {
   e.preventDefault();
   const { total, count } = getTotals();
-  const ref = "#KM-2026-" + Math.floor(1000 + Math.random() * 8999);
+  const ref = "#KP-2026-" + Math.floor(1000 + Math.random() * 8999);
   $("orderRef").textContent = ref;
   $("successSummary").innerHTML = `
     <div><strong>Customer:</strong> ${$("coFirstName").value} ${$("coLastName").value}</div>
